@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there 👋 I'm Sandile
 
-<!--
-**sandileSiwundla/sandileSiwundla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tech enthusiast exploring **blockchain**, **cloud**, and **software dev**.  
+🔭 Currently: building cool stuff with **Solidity, Next.js & AWS**.  
+🌱 Learning: advanced Solidity + cloud architecture.  
+👯 Open to: blockchain + dev tooling collabs.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+Python · Java · JavaScript/TypeScript · Solidity  
+React/Next.js · TailwindCSS · AWS · GitHub  
+
+---
+
+📫 Reach me:  
+[LinkedIn](https://linkedin.com/in/sandile-siwundla-51b0b5307) · [GitHub](https://github.com/sandileSiwundla) · ✉️ sandilemsiwundla@gmail.com  
+
+---
+
+⚡ Fun fact:  
+*"Every atom in your body was forged in the core of a star ⭐ — you’re literally made of stardust, connected to the universe."* 
